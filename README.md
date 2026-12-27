@@ -11,7 +11,7 @@ K Dash is a live dashboard for *FIRST* Tech Challenge robots: graphs, tuning, lo
 ```groovy
 buildscript {
     repositories { maven { url = 'https://darrenchan99.github.io/kdash-maven' } }
-    dependencies { classpath 'org.ksuite:kdash:0.1.0' }
+    dependencies { classpath 'org.ksuite:kdash:0.1.1' }
 }
 apply plugin: 'org.ksuite.dash'
 ```
