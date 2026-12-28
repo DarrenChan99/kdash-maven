@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.ksuite",
+    "module": "kdash",
+    "version": "0.1.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "kdash-0.1.9.jar",
+          "url": "kdash-0.1.9.jar",
+          "size": 733086,
+          "sha512": "d4155b4161b01d2e23edc371ca0487bced50a3309a78b12fc7d17e7e9856dd0ae852f288359c9d587325c81c8594a0a4c1d40b9459f31edb2583c32235f0974e",
+          "sha256": "76706fd35b3f5fca1b4d32245d42f69de3248f3a171110d25c08fcb8e9284297",
+          "sha1": "309ec0ddf7b7aa3addae512057ef6b93a5c27f7f",
+          "md5": "80a6c6b63e8086516a392319b07a8c5e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kdash-0.1.9.jar",
+          "url": "kdash-0.1.9.jar",
+          "size": 733086,
+          "sha512": "d4155b4161b01d2e23edc371ca0487bced50a3309a78b12fc7d17e7e9856dd0ae852f288359c9d587325c81c8594a0a4c1d40b9459f31edb2583c32235f0974e",
+          "sha256": "76706fd35b3f5fca1b4d32245d42f69de3248f3a171110d25c08fcb8e9284297",
+          "sha1": "309ec0ddf7b7aa3addae512057ef6b93a5c27f7f",
+          "md5": "80a6c6b63e8086516a392319b07a8c5e"
+        }
+      ]
+    }
+  ]
+}
